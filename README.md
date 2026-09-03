@@ -19,6 +19,12 @@ The goal is to help business teams understand sales performance and identify opp
 
 ---
 
+## 🔗 Project Links
+
+📊 **[View Report](https://app.powerbi.com/view?r=eyJrIjoiYjUzZWQ5YWMtZWUyNC00MmEzLThhYmQtMTk3ZGM0MmM3OWFmIiwidCI6ImU2Mjg4YTNiLWZlNTQtNDIzZC1hNTI5LWI3YzMzZTBjODJkYyJ9)**  
+
+---
+
 ## 💼 Business Problem
 
 Mobile businesses generate large volumes of transactional sales data across products, customers, locations, payment methods, and time periods.
