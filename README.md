@@ -200,24 +200,6 @@ Based on the analytical findings, businesses can consider:
 
 ---
 
-## 🖼️ Dashboard Preview
-
-Screenshots of the Power BI dashboard will be added here.
-
-### Executive Overview
-
-![Mobile Sales Dashboard](assets/screenshots/executive-dashboard.png)
-
-### Sales & Product Analysis
-
-![Sales Analysis](assets/screenshots/sales-product-analysis.png)
-
-### Geographic & Customer Analysis
-
-![Geographic Analysis](assets/screenshots/geographic-customer-analysis.png)
-
----
-
 ## 🛠️ Technology Stack
 
 - Power BI
